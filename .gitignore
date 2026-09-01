@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Generated at runtime by the netlist analysis mode
+# (process2_verilog_parser.py writes these to hand off to draw_graph_netlist.py)
+src/graph_temp.gpickle
+src/graph_source.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

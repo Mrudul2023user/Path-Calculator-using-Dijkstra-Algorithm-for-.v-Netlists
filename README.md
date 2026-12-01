@@ -194,7 +194,3 @@ extension:
 - Only Dijkstra is implemented. The paper notes Bellman–Ford and
   Floyd–Warshall as natural next algorithms (for negative weights and
   all-pairs paths, respectively).
-
-## License
-
-MIT — see [LICENSE](LICENSE).
